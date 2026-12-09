@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://posada-del-paraiso-traslasierra-943.netlify.app/sitemap.xml

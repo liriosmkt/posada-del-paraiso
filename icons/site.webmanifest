@@ -1,0 +1,20 @@
+{
+ "name": "Posada del Paraíso",
+ "short_name": "Posada del Paraíso",
+ "lang": "es-AR",
+ "icons": [
+  {
+   "src": "/icons/favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icons/favicon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "theme_color": "#1F1A15",
+ "background_color": "#F1E8D6",
+ "display": "browser"
+}

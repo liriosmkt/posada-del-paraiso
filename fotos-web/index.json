@@ -1,0 +1,1052 @@
+{
+ "atardecer-lavandas-pileta-sierras": {
+  "w": 4624,
+  "h": 2084,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoYAAsAPu1iqk2ppaQiMAgBMB2JQBOgBEC3LZIaSc1MAP6Rpn9tqYeZkq5Wgt/k6UQtoVnbMROtJPGkogAAAA==",
+  "alt": "Atardecer en el parque de la posada: lavandas en primer plano, la pileta con sus sombrillas de paja y las sierras al fondo",
+  "did": "grado común; sombras levantadas",
+  "src": "Entorno#4"
+ },
+ "atardecer-sol-sobre-pileta": {
+  "w": 4000,
+  "h": 2250,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwBACdASoYAA0APu1kqk2ppaQiMAgBMB2JYwC06BulNSols3Q+zvbV7AAA/unp7M713P9KEQWg/PXeZ5HaahdZPZE23IHi9q2v+E9wAAA=",
+  "alt": "El sol bajando sobre la pileta, con el monte en sombra",
+  "src": "Entorno#1"
+ },
+ "atardecer-cielo-sierras": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2048
+  ],
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JQBdgBCyyxFHjJJj2qQgAAP6QJFhqfD4NaANUoc8uhknrlAavuWrU0iL1X7zH8kNPanvhhNAAAA==",
+  "alt": "Cielo de la tarde con nubes doradas sobre las sierras y el parque",
+  "src": "Entorno#23"
+ },
+ "atardecer-huespedes-parque": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwBACdASoYABIAPu1mq06ppaQmKA1RMB2JZACxHy/Bewwr6Zwv4zcMlaGxsXFx7AAA/uv8rIOwhLyrzQOn24st5j0qacGRa2xczjYxXfYNLOj/L7+J7yja9TW9KCAm5kvOQJt6Cct3A4uwBQHXku+snHO3BEYbhJgadonoAAA=",
+  "alt": "Huéspedes conversando en el parque con la última luz de la tarde",
+  "src": "Actividades-experiencias#10"
+ },
+ "pablo-desayuno-afuera": {
+  "w": 3072,
+  "h": 4080,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBQCdASoYACAAPu1krE+ppSQiMBgIATAdiUATpmQwo31aJR6KMJXztZhjLNIzhTrEYkepUAD+60bbJ+3CfVHE0ON4UUY9Ak3+8DOtfvf8G24tIm7nYwgdpvGaIoQ7v34bQblOJWTOHkONUQSxFydOithD4bsYXkX/SxisuA+j1mdiLYn8LWilU0cILoe4bQXzxuA+r82QAA==",
+  "alt": "Pablo, el anfitrión, preparando una mesa de desayuno en el parque",
+  "src": "Actividades-experiencias#6"
+ },
+ "tranquera-entrada": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoYABIAPu1mqk2ppaQiMAgBMB2JZwDDNCGvEWkCx1ZOwWcAlRRfYAD+1imGRYTUjeFP8QNlqK/Oc6mdqd+KdSCxmYRjhR4ZN8cl45AMJOKhIvb7jJFrsZxF4Hv2AAAA",
+  "alt": "La tranquera de madera de la entrada, con el cartel de la posada y luces encendidas",
+  "src": "Entorno#6"
+ },
+ "suite-x1-mesa-lamparas": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JZgCdABt0aRqiWZ+KtBggAPwNe6xiiL0/y2EETv8n896VWWU0vellgPiMUmH6Hrv/+XYr1PGBRzbUljFK3em2euzj8WcAkAA=",
+  "alt": "Mesa de madera de la Suite X1 bajo lámparas de papel, con una ventana al monte",
+  "src": "suite X1#2"
+ },
+ "suite-x1-vista-general": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBQCdASoYABIAPuFgqE2opaQiMAwBEBwJQBOmUABqXQ+YSoTZkZDcd+qPwzika8UFR0AA/ti49Ec/K/V0ZxEJ2Vs90LGFlqUDuF+kBvVhOVXxCJKX+01seMWzkN3gZ2crWR0R6Aw1qnWMVO5F8Bu+DSIAAA==",
+  "alt": "Vista general de la Suite X1: comedor, living y la escalera al entrepiso",
+  "did": "nitidez y exposición",
+  "src": "suite X1#1"
+ },
+ "suite-x1-copas-vino": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYABAAPu1iqk2ppaQiMAgBMB2JZgCdMoADRuExiZrYTnHj4AD+nVGS7C6eVz8+HPdToUYCV8R+uCPy+cA9YJWexc/U8YP22KlNhizv2ZyTj83wnPUnXCGCclgUH440u9lP/VFxYAA=",
+  "alt": "Una botella de vino y dos copas sobre la mesa, junto a la ventana",
+  "src": "suite X1#3"
+ },
+ "suite-x1-cocina": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYgCdMoACjvvFCzNsAfGePAD+HXQ3XlUfePzy2xaY7sceyGWDdTMDxqMlKYP4MPSyefyDqCOBTvTKq4byk94rLoti8AAA",
+  "alt": "La cocina de la Suite X1, con microondas, pava eléctrica y bacha",
+  "src": "suite X1#4"
+ },
+ "suite-x1-salamandra": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYABAAPu1iqk2ppaQiMAgBMB2JYgCdMoACOhFT2GAsiYfAAAD+Vt9P69PHqfnsVqbN2i+6QkAkijao2qpc157F/sasinQE3vo01FRNGIFBkok501IX+K2gAAA=",
+  "alt": "La salamandra de la Suite X1 junto a un sillón",
+  "src": "suite X1#5"
+ },
+ "suite-x1-cama-entrepiso": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JagCdACHckcstTrekkl9YAP7NTzmzt0DxZDxSOR/pLuLd+Rqj5m/IuI4WDe7v+mc+n/TQLypObTHwlMcC49WomQ6CtrAMQN0yqBGmWjnVZOIS1CCkAAAA",
+  "alt": "Cama de dos plazas y media en el entrepiso, con almohadones rosados",
+  "src": "suite X1#6"
+ },
+ "suite-x1-espejo-canastos": {
+  "w": 2557,
+  "h": 3835,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACQBgCdASoYACQAPu1qq1GppaOiqrgKATAdiWgAnTPCwpgrrEReZK9mahacmrSMxQSOHO3fg+bxwyYkyfkAAP7ZCtlBXgOFHdwIIXB6G5VDfED8u+77Xm78mEEg3VCOnFW/E1I50bgRNrMjFYr/E8FR3vgP1ydEEzaNayUFKfI1H0qB1HBlCYNRtKPZxMfBaz2u9ByL0ed4Ghrzt1m67T4Oo/oIJAMD5jQ8ApZNHvQFsfIAAAA=",
+  "alt": "Espejo y canastos tejidos contra la pared de ladrillo",
+  "src": "suite X1#7"
+ },
+ "suite-x1-futon-salamandra": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABAAPu1kq04ppaQiMAgBMB2JaACdOUDZABGuPLXB97JWGEc5DwAA/ILf5PpE5ZB3JDKuRUSGoTCoakiuslKGJ9wXqx2/RitwIVX45Z2NlD/uSgi4wiuizQhVq9LAvN5xrMYAAAA=",
+  "alt": "Futón con almohadones al lado de la salamandra",
+  "src": "suite X1#8"
+ },
+ "suite-x1-escalera": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBQCdASoYABIAPu1srFEppaQiqAqpMB2JZgCsOUAAZtv4eotTnOmYxH/m9ulLoji4AADw1VIKe7dQv6k39ILH8ANkec+8idPS257NcFhpmJ/3afqjUbgI0uwGzMS9RcrCR0owJ41qImt1r8YPSjjtNF3aCIGgAAA=",
+  "alt": "La escalera de madera que sube al entrepiso de la Suite X1",
+  "src": "suite X1#10"
+ },
+ "suite-x1-vista": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYABIAPuVep02pJSOiMAwBIByJZAAAW8+AnFB6ZNjRCkkoAP1E0m248nWL4T0hI1ZuXfJXz/9ssZ+VXc6J1//rh8fjtbh7Oy/ztNNXfs2M5yJ9hpFYSrQ0bPGnSmlJd2Pk0hcYIjhgs1JtYAA=",
+  "alt": "Vista desde la Suite X1: el monte, el parque y las sierras",
+  "src": "suite X1#11"
+ },
+ "suite-x1-comedor-ventanal": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCsIMgCrwUT/l05z+ZdC0AA/q3VJOd3f2MtCLK/WdSf9tCYXsixywvUe7FZ61mUyFcF8gX738iDQC2FwFK5g0JREW15QIBr4AAA",
+  "alt": "Comedor de la Suite X1 con ventanal y lámparas colgantes",
+  "src": "suite X1#14"
+ },
+ "suite-x2-mesa-ventanal-vista": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoRwABPEEo2XI40fU0AA/rvxwj+4mt7zyLX42nKmud0RyNGU568f7o71ZZD6l7HY84bRdu4GpO4sW5TVIPIWVAlL4lbGZQALSxC6eEAAAAA=",
+  "alt": "Mesa con mantel y ventanal de la Suite X2 que da a la pileta y a las sierras",
+  "did": "exposición +4 %",
+  "src": "Suite X2#15"
+ },
+ "suite-x2-cama-ladrillo": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYABAAPu1kq04ppaQiMAgBMB2JaACdMoR3ABsBBzjIeJE4cwAA8YPayStye8fBjIuq5l9+w/IcAkLIpa91H9YzbfH1X7YdjHtT91XBwD4KsIofPkR+VWllwAA=",
+  "alt": "Cama matrimonial de la Suite X2 con almohadones negros y blancos, contra la pared de ladrillo",
+  "src": "Suite X2#11"
+ },
+ "suite-x2-florero-lavanda": {
+  "w": 1270,
+  "h": 1092,
+  "widths": [
+   480,
+   768,
+   960,
+   1270
+  ],
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBQCdASoYABUAPu1cqE6ppKOiMBgMATAdiWgAnTKEeWgVDHw2aDVsQS12B0aGWXsQAAD8/kB50U9/URy8ivD5HJxKu2bAVajGK55CfLx0rWr4P00vcN249+8/zDoAArR8UlSxHhRiFRm6pItEtMGJKfSgvF4H0uCdaqBX/EuT0wORDWwR0sgMgAA=",
+  "alt": "Florero con una rama de lavanda sobre la mesa, con luz de ventana",
+  "did": "recorte al detalle",
+  "src": "Suite X2#16"
+ },
+ "suite-x2-living-futon": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JbACdMoR3ABz/0HOsAIff+SY5QAD+Xk2h+1Q6G9k/b4dO4HTRgnhPXIZRdU5p9KiTUhJVhS6ZP9zWnNeQvwZhdu45PVKjbjZlwoFZ6tw0/FL5kAA=",
+  "alt": "Living de la Suite X2 con futón, almohadones y alfombra tejida de colores",
+  "src": "Suite X2#9"
+ },
+ "suite-x2-exterior": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoYABAAPu1orU6ppiSiMAgBMB2JQBdmUABR3OvgJOvMAEAhAAD+dBv0EeEzibdtJ0FSQYe8N/fe2LQSLCgOV2zbwBP6h2GM+g+wAjHkCb7EbFJFqoKAAA==",
+  "alt": "Fachada de ladrillo de la Suite X2 con su galería y la puerta vidriada",
+  "src": "Suite X2#14"
+ },
+ "suite-x2-living-alfombra": {
+  "w": 3936,
+  "h": 2624,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoYABAAPu1mq04ppaQiMAgBMB2JagC06A3/ThLvhIlWwAD8UMAusiJwCxz/MIJeIbzNxrufVB5Sx6ykSHwtegtgFmOo/jp2m95LxbsuESMHl3R/TDVvku6Sqmlg804LouMYAAAA",
+  "alt": "Futón con almohadones y alfombra tejida junto al ventanal",
+  "src": "Suite X2#2"
+ },
+ "suite-x2-cama-planta-alta": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYAB4APu1oq0+ppiOiMBgIATAdiWoAnTM0QpgTiFq4N/N7OKPaHA6TbgW4AAD6foiyVd0HGc8NwDM4kmb/WnDC1FvxPh9Jh1wgJAkiHxII9b2IyBznE5lAvp3SD8GJLRmsSR885BGG/jywKJJupxiuhtMk2RB6fBAq+x9KyNhcPjKeTimfiPIaL6vGgAAA",
+  "alt": "Cama de la planta alta de la Suite X2 bajo el techo de madera",
+  "src": "Suite X2#3"
+ },
+ "suite-x2-bano": {
+  "w": 867,
+  "h": 1156,
+  "widths": [
+   480,
+   768
+  ],
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBQCdASoYACAAPuFepk2opSOiN/qoARAcCWMAvdAZeRjKC3N2sDBiymV6vap3+53XyAAA/pm83Fn14ZjuTuZFJlbGwvIyX9fW0eo0jbR89c/m12O2mKLD566ItHFpigxQaodvfv/2Pb+9MFs7etcezOTUuA5cfuPkL4AA",
+  "alt": "Baño privado de la Suite X2",
+  "src": "Suite X2#5"
+ },
+ "suite-x2-cama-vertical": {
+  "w": 3072,
+  "h": 4080,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACQBQCdASoYACAAPu1cqE2ppKQiN/VYATAdiWMAnTMwR1AQmnxFweoqA2ubaXB4HDOJiIf6WACxhMENDa+CH+R0W26Z9iZOpZsWP3CAPhGx5LmsiaV7JHlXBT8JWp9Fdsbw7MW/l6D10eVwW3T5ewyxjJ+xxdo9APe7P1LLfyqAAAAA",
+  "alt": "Cama de la Suite X2 con almohadones y ventana con cortina",
+  "src": "Suite X2#8"
+ },
+ "suite-x2-comedor": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwBACdASoYABAAPu1iqk4ppaQiMAgBMB2JYgCdMoR3ACT6DT4874WV11lNDFgAAP28YIjz4tttU11cgJJLN1paN/QrO6Xkzlw2sd3B1nfUqCJQLIFa2ZDrZ6Np3iVqrJtKfpyvHeDWWT2qkMeJ/AAA",
+  "alt": "Comedor de la Suite X2 con mesa, sillas y ventanal al monte",
+  "src": "Suite X2#12"
+ },
+ "suite-x2-comoda-ventana": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUABfiXgsXeJLk1IhJywAAOJ4x+sEqaNd3Mq6rBXZTqylEtB175soGDSpJoa5iXR7vYVVasrMg8Cyeha5SAA=",
+  "alt": "Cómoda antigua y puerta-ventana con vista al monte",
+  "src": "Suite X2#13"
+ },
+ "suite-x2-cocina": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoYABAALrV2u12jqampiYC0SgCdMoR4GFS7jlHTWTFL9IAA/s4CxRzAVfCuwWxROqvSWB0rArB23TknA/FTFV9gOeLgVAu1voZEKFZvYdUVgAAA",
+  "alt": "Cocina de la Suite X2 con bacha, microondas y estantes de madera",
+  "src": "Suite X2#18"
+ },
+ "suite-x2-futon": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoYABAAPu1iqk4ppaQiMAgBMB2JbACdMoRwACRwZf3S1otCgtQA/eHkwuQVXDaSPzpr77sDQAikSy3ieEO3L94SpHTaEfY1t7BuDTfXr2ZOXf5dm9IezIgAAAA=",
+  "alt": "Futón con almohadones negros y rayados y alfombra tejida",
+  "src": "Suite X2#19"
+ },
+ "doble-d1-cama": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoYABAAPu1iqk2ppaQiMAgBMB2JYgCdMoACa+f6N7XKlphyHoAA/eK3tEV4z6ecoIFxg7W3l1yqM53mItaJYanQkZ4lKMEx3hjLASC5xH/fAj5hQYq/qyFSocUXzSPowAA=",
+  "alt": "Habitación doble D1: dos camas con almohadones lila y una ventana al verde",
+  "src": "Habitacion doble D1#2"
+ },
+ "doble-d1-cama-ventana": {
+  "w": 1365,
+  "h": 2048,
+  "widths": [
+   480,
+   768,
+   960,
+   1365
+  ],
+  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAwBwCdASoYACQAPu1krU8ppSQiMBVaqTAdiWIAnTlBV9V5orH8KYsb5fCABKpB+vNq0nvefhPrp4KcVgpMstQ+1wAA/toeyJOI5wJT51/DvieiZM/BntB6t5UmeANKl0xeYAZn14+K+fEJpo0u9diwLjITBnsPeoZqF0uvnAGjEvH7RD0R5yMhG4EAVffBAyELRTUvSTh00TrAKUil1GGFyKyBmcAopAAAAA==",
+  "alt": "Cama de la habitación doble D1 bajo la ventana",
+  "src": "Habitacion doble D1#3"
+ },
+ "doble-d1-heladera": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   768,
+   960,
+   1200
+  ],
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBQCdASoYACAAPu1qqk+ppiOiKA1RMB2JQBfJCLdNHF2lDp5YAp8mdBqri/nA7GC7T0AA/uGXzNAuKMr22SRVJ1lbYRkZ/XWaLbqA1/rvy+AC0dlpnkqW0T7f0SfCl2SY1+xzjKn/m48VeOvv1paLruBDzx7JRjv4Ez89m7qZGH48TCVNlgny1XoNP1g+iN6WAAAA",
+  "alt": "Heladera y bacha de la habitación doble D1",
+  "src": "Habitacion doble D1#1"
+ },
+ "doble-d1-bano": {
+  "w": 1365,
+  "h": 2048,
+  "widths": [
+   480,
+   768,
+   960,
+   1365
+  ],
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwBQCdASoYACQAPt1apU2opSOiOrZoARAbiWMAnTOmgfHDRXIxarlposiU/gPjj9Zfs4sEFI2+AAD+Zem+vzjhA7DZ2ScysHeuhVfaRMKQzTgrydyUDKRWA5WLkBD9yZOSMguY5/ZTIg1siKqFdO+UpcdJpOQFrrSQuz/v+l2lXf70A2Y7cj7ZdFqRrncm3twJwu6i/RwAAA==",
+  "alt": "Baño privado de la habitación doble D1",
+  "src": "Habitacion doble D1#4"
+ },
+ "doble-d2-frente-piedra": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQBACdASoYABIAPu1mqE2ppaOiMBgMATAdiWcAwoAQ11LGYaDfP1G2fgbLZWAA/pG1BEA/FnU1W1w8UnqZrUPiuLvpRtLbe2PWHwTLtYeZGJEH/b1bullEBWqAAA==",
+  "alt": "El frente de piedra de la habitación doble D2, con una mesa de hierro blanca y lavandas",
+  "src": "Habitacion doble D2#1"
+ },
+ "doble-d2-cuadros-planta": {
+  "w": 1365,
+  "h": 2048,
+  "widths": [
+   480,
+   768,
+   960,
+   1365
+  ],
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBQCdASoYACQAPuFapE2opSOiOrZoARAcCUAX7PQAJutCxK77frBnyZ/Qj8hmDDcIyiKRIgAA/lLDeRCyfRzBDrBuB9UwHA7Dpa6pRzVP6fTUabtx1vGKeWA8Gqvv0h02oZf3GkvpN8GD4/gpcSUwav8hnrB8S1sZg3fbQY2TeZAg3Y/suAAA",
+  "alt": "Rincón de la habitación doble D2 con cuadros y una planta",
+  "src": "Habitacion doble D2#2"
+ },
+ "doble-d2-camas": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQBACdASoYABIAPuFeqU2opaQiMAwBEBwJZQAAW7N+pSOPOHpPbrqHbpCjvCAA/ndOmo/MldPhWrYD9nB+EpmgQIj46B9m/uHCMSudUQATQrRJFx6Xt37YunzCxR7Wjq+JnfNgfNNoY2MCAlgkIAAA",
+  "alt": "Habitación doble D2 con dos camas de una plaza y ventanas con cortinas",
+  "did": "nitidez y exposición",
+  "src": "Habitacion doble D2#6"
+ },
+ "doble-d2-cama-matrimonial": {
+  "w": 960,
+  "h": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoYACAAPtFapE2oJaOiN+gBABoJYgCw7C6GlRuDZOQwANcalfprlyuWX8gA/IMT5ErRSlLch0NcdZ4V/2bgNluBXYmWWnyfsbSfMHlHha945kfiwKTstotXqDgx8zkso+3CHVJ0s+vnsfNqytNUL94Algq/WxHQ5HQZlP88fWfUj1UAAAA=",
+  "alt": "Habitación doble D2 con cama matrimonial y toallas",
+  "did": "nitidez y exposición",
+  "src": "Habitacion doble D2#7"
+ },
+ "salon-desayuno-hogar": {
+  "w": 4624,
+  "h": 3468,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACQBACdASoYABIAPu1kqk2ppaQiMAgBMB2JQBOmYdBpOHDb7zn4Rueo+zPU8QAA/uQPCnhZ4xIIMIHvwgznc74vVOIQNOQzyE+llDL/PnU2O3Ez1hnObiNk8KpCmA9TvkENSBdbNax1YTAbGsUQAA==",
+  "alt": "El salón: buffet del desayuno, hogar de ladrillo y ventanales al parque",
+  "src": "quincho salon desayuno#1"
+ },
+ "salon-hogar-encendido": {
+  "w": 4000,
+  "h": 3000,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBQCdASoYABIAPuVep02pJSOiMAwBIByJYwC7AB06RDF2olxYrNsbkDhhR6QBxYoAAP6F2XeUwCI8ty9aUnl4PevQNUN5ef/63uwCcX1wfAMdWElKH6IP/8hsoqrVZMFKUOqxjWtYqOwk1od5z6YKm2eNisAA",
+  "alt": "Mesas del desayuno en el salón con el hogar encendido",
+  "src": "quincho salon desayuno#15"
+ },
+ "desayuno-mesa-vista-lago": {
+  "w": 3072,
+  "h": 4080,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQBACdASoYACAAPu1oqk+ppiOiKA1RMB2JQBadCFGwQ35kj8DpCfW50g47uWnqAAD+1zqTbxFRjLaaDKAyMzigGT3DVBqYeNB8ZFN5tSi3glt+RVskSnDRIp9yYYTy0HLmlVPPf6MJeEufmYXvVEubZcQNRjYHSkiJnQ0wmD9wAA==",
+  "alt": "Desayuno servido en el parque: café, jugo y medialunas, con la pileta y el lago al fondo",
+  "src": "Actividades-experiencias#5"
+ },
+ "desayuno-buffet": {
+  "w": 4624,
+  "h": 3468,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASoYABIAPuFWpU2opKOiN/qoARAcCWMAvzgNOnq0+RM5tURA8TW+SuAA/KqwjIcfgSOnSMWyKBDTO2Vcja377qRlYqqo87Z8eFCqMgePuyStAM4flJ6SG0tpw0MuUvHnAgAAAA==",
+  "alt": "Buffet de desayuno con panes y dulces caseros bajo campanas de tela",
+  "src": "Actividades-experiencias#1"
+ },
+ "desayuno-mesa-vista": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA0APu1qrU8ppiQiMAgBMB2JZQDG9CHYK1Qy7D1niNKAAP7nrYqJmuG9pVc0DxtCnEAKobSM+pJwcJXGnzF/1qx8JyUC4RYAAA==",
+  "alt": "Mesa de desayuno puesta frente al ventanal con vista al parque",
+  "did": "se recupera el cielo quemado",
+  "src": "quincho salon desayuno#4"
+ },
+ "desayuno-mesa-sol": {
+  "w": 1156,
+  "h": 867,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwBACdASoYABIAPu1kp04ppaMiMBgMATAdiUAZQAHk7K0MMu4ie1LqsJKtgAD+wDVJWjLiFECpy+fUlmPE5HW2tdsKog1BHLsADSaIfsB2JPRnjA8T5l1oGdA5LwAA",
+  "alt": "Mesa del desayuno con sol de la mañana",
+  "src": "quincho salon desayuno#5"
+ },
+ "salon-futon": {
+  "w": 1440,
+  "h": 1148,
+  "widths": [
+   480,
+   768,
+   960,
+   1440
+  ],
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwBACdASoYABMAPu1cqk4ppKOiMBgMATAdiWMAwNwKEzha0M2gLPtY2FImjE7vjsAA/dhp2kC8v4wqpdC3DQmdwwqyfy1o6FGrDNg3K5dXNWz7ikY9oyiKMzm1iGuq/CEjJGsBpzBYFPbhJdVvRdQNAAA=",
+  "alt": "Futón con almohadones de colores tierra en el salón",
+  "src": "quincho salon desayuno#2"
+ },
+ "salon-sillon-mimbre": {
+  "w": 1440,
+  "h": 1148,
+  "widths": [
+   480,
+   768,
+   960,
+   1440
+  ],
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoYABMAPuVgpU2pJaOiN/VYASAciWUAxNgKpOEkJNxty6ROE2fAAPQyM811PC0WztWD8DLuIpjKBjR5xMZRAZJq5vlRg793LupNqdQ8Wxdmqtst84ZKuAUj+1CndmS0Ygu2EKWbDwAAAA==",
+  "alt": "Detalle de un sillón de mimbre con almohadones",
+  "src": "quincho salon desayuno#3"
+ },
+ "salon-futon-salamandra": {
+  "w": 1440,
+  "h": 1148,
+  "widths": [
+   480,
+   768,
+   960,
+   1440
+  ],
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABMAPu1qrVCppaQiqAqpMB2JYwC3uAwjWxZXCvEGdTi6BemedygAAP7KF7dwmI4U1A63NetCczJW7yWw0llQzcdRvRSOAbl8k06eea4ZJ/HQW4ArJsA+8Itcuz5vkwYr3wHyiOdlIiEQQSriMHDmmUDQ1iIr4WAAAA==",
+  "alt": "Futón junto a la salamandra del salón",
+  "src": "quincho salon desayuno#6"
+ },
+ "salon-juegos-de-mesa": {
+  "w": 1440,
+  "h": 1148,
+  "widths": [
+   480,
+   768,
+   960,
+   1440
+  ],
+  "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBQCdASoYABMAPtlapE2oJSOiN/qoAQAbCUAW32ZdbIa4I6c5VGIa8faEDGXf1LHoGYwA/vMjK+mplrxI360kBlnYNcpvTKVYCHZCOdi/OlVvCGFWmtLQn7YmzFg6QcGoMXEEoMIOwxG9rTZG/yiUS6OkPExsrVXRWre32ksC8mn2IicAAA==",
+  "alt": "Juegos de mesa del salón: un tablero de ajedrez y fichas de madera",
+  "src": "quincho salon desayuno#7"
+ },
+ "salon-tocadiscos": {
+  "w": 1440,
+  "h": 1148,
+  "widths": [
+   480,
+   768,
+   960,
+   1440
+  ],
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBQCdASoYABMAPt1WpU2opKOiN/qoARAbiWUAwZAee+0JRKkzTfLeGECVn6AJgBmJ2AAA/rNEZLP85XV9yVAqADn3b0JDyVGvIhB7A51JuvZayq4mUBCmZDCqhe+GkIbs/3dqeBnZHyKOS9ULYLD6AAA=",
+  "alt": "Un tocadiscos con un vinilo girando",
+  "did": "nitidez suave",
+  "src": "quincho salon desayuno#9"
+ },
+ "salon-comedor": {
+  "w": 1600,
+  "h": 1200,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBQCdASoYABIAPu1sq1EppaOiqAqpMB2JYgCxHt8Bqfrf1WHMh1cEfwwar42olAUrbrQAAP7oz3Sy1Ka1HD0Ed1GTFF6NcnY1TI+QkHrFZPyvpegXx7fkxW++l+RUQaSQDMX/6a5+2PegUWoowC2TVyg0JwOzyNwIZ6GkZEnKbrMgAAA=",
+  "alt": "El comedor del salón con las mesas puestas",
+  "src": "quincho salon desayuno#13"
+ },
+ "salon-futon-ventanal": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQBACdASoYABIAPu1opU4ppiMiMBgMATAdiWcAyFwR+1YRR//JdGTuGOW4tT20AAD+6PqGLxIc0HlFy68jmvG2ncibvfsPe/q7EQiDodC8o03cPBWnVe0YJf78ugptIxveVgS02Ee4AAAA",
+  "alt": "Futón frente al ventanal del salón, con vista al parque",
+  "src": "quincho salon desayuno#14"
+ },
+ "quincho-parrilla": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYgCdMoABwiTmIPBRhOzjAAD+oMyzochOvoROz2829tglTxDJNs2lUT+aNXWjG93Ucr74wWK4BNkz+0i+BDvFyDeqMEX+fcAAAA==",
+  "alt": "La parrilla de ladrillo del quincho, con mesa y bancos de madera",
+  "src": "Entorno#24"
+ },
+ "quincho-galeria-luces": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoYABAAPu1kqk2ppaQiMAgBMB2JQBOgBCRO7vPV9Zem96IgAP7o2+IzAYqWsEoyaycduRPVbRCrdKCY7ZBkQQQSNJRxS4c2/1/NAn/eB+bqEl5m2tB8AAAA",
+  "alt": "Galería del quincho con guirnalda de luces y vista al monte",
+  "src": "Entorno#27"
+ },
+ "quincho-noche": {
+  "w": 1156,
+  "h": 867,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwBACdASoYABIAPu1eqk2ppKQiMBgMATAdiWUAt7gQ7SXCqZBYdABUwVon0edivYAA/qaceSGo89Lz0/2nVfQOT/iTNEcOLioa0qblnyqO3Azvn1gPi8HvHWNJTgBwAAA=",
+  "alt": "El quincho de noche con las luces encendidas",
+  "src": "Entorno#10"
+ },
+ "quincho-picada-fuego": {
+  "w": 4000,
+  "h": 2250,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2400
+  ],
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoYAA0APu1iqk4ppaQiMAgBMB2JQBOgAtV4h0XwtgAA/ND8CztDAztXDO989i9/to9ZbC3q9NhS1qNRWQsyruSTtKqlR7R3S+SEAeXzMElKBQAA",
+  "alt": "Picada, vino y fuego en el hogar del quincho",
+  "did": "más calidad de compresión: es una foto nocturna y se pixelaba",
+  "src": "Entorno#3"
+ },
+ "quincho-galeria-mesas": {
+  "w": 1156,
+  "h": 867,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBQCdASoYABIAPu1ep06ppKMiMBgMATAdiUATpljoOHkokBJWjcsCfw6FaErggzqFPRG1AAD+oEIRdjHd1I8VKmwt5nTAejMKaW80I2T0MC3mP2n9snNwZiIvILvpDhF8muEbyHG4a0oAAAA=",
+  "alt": "Galería con mesas y sillas de hierro blancas",
+  "src": "quincho salon desayuno#12"
+ },
+ "quincho-cocina": {
+  "w": 1156,
+  "h": 867,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoYABIAPuVepk2pJSOiN/VYASAciUAWI9joNiqmSVSuwoDUAesgAP7cpAqcLoTb4XpxrcPEJ0mTg7aFiwggC9pJ2jAVzNA0xpWhsiyQF9VjzK8lQ3hcQ/98KsUAuwAA",
+  "alt": "La cocina del quincho con estantes de madera",
+  "src": "quincho salon desayuno#11"
+ },
+ "pileta-vista-lago-sierras": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600,
+   2048
+  ],
+  "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JQBdgBDuK4kPj3R1MELwA/u1HLuZNs+Fx7q+nB4CCq222OQ+v3WGz5Wim9iv6bphooKP/xgA=",
+  "alt": "La pileta con reposeras, la sombrilla de paja y el lago y las sierras al fondo",
+  "src": "Entorno#22"
+ },
+ "pileta-sombrilla-paja": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAwCdASoYABAALrV2u12jqampiYC0SgC7AD0Ofge9D6RpJoAA/ud73w3wqRzx/ZVoRY2Zl168aTvDU3U7V4uv3x35L2NEPPB4sx6q8W8NwCTAXvHsoPfRD2EHoAAA",
+  "alt": "Sombrilla de paja y reposeras al borde de la pileta",
+  "src": "Entorno#18"
+ },
+ "pileta-agua": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAwCdASoYABAAPu1krU2ppaSiMAgBMB2JbACdMoRwACD/PzRm7PLYAP7ZTZaCyoS/r7GvPtV/P5hql5E7iXoUCHOVVIuj2YlZulGF1LhGVn8WqPPvB643cEcDiqEJrPNSlcAA",
+  "alt": "El agua turquesa de la pileta con el monte alrededor",
+  "src": "Entorno#19"
+ },
+ "parque-hamaca-contraluz": {
+  "w": 2250,
+  "h": 4000,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBQCdASoYACsAPtlepk2oJaOiNVv8AQAbCWMAthQYdlQfugq3OWU1tPKZCkbV6uq6EJg/VJr3YAD+MRkRROtGdp075nLOYM1zUZBLz+c/Ee1u6ZUHa3vuCl8aWeOgD8aecbkUR0ITIXxrJJwT0TBycUWWeZJ6J8xrmb5xjBo/+Ly2IZm2zdsQBl3TfWZq+UQ7+LqLh19Gogsj7UAAAA==",
+  "alt": "Hamaca paraguaya colgada de un árbol, a contraluz, con el sol entre las ramas",
+  "src": "Entorno#2"
+ },
+ "parque-huesped-hamaca": {
+  "w": 4080,
+  "h": 3072,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBQCdASoYABIAPu1gq1AppSOisBgIATAdiWIAxQshgRfXYdwNb7lB4PfUrY28i2FIAP6RkPvcYezk/weX3e493tdP6H8IhJNivXLcb1jgcrkHZ3HIL2i+LFT4Mf+Uy3JWCpP9msPnWZslYGR5BlD/SyTIljYAe8AAAA==",
+  "alt": "Una huésped leyendo en una hamaca paraguaya, con la pileta al fondo",
+  "src": "Entorno#14"
+ },
+ "parque-hamacas-arbol": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JYgC06Btdp7v8x9m2Pad4AP7EznreEaa9xVKX/IbhcSaxIl0JA61yESeUKyVKVV7q1sK1Iw3iQM3J+qbYTXrAAAA=",
+  "alt": "Dos hamacas paraguayas a la sombra de un árbol grande",
+  "src": "Entorno#17"
+ },
+ "parque-flores-amarillas": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1kqU2ppaQiMAgBMB2JagCdACHVkxdKV6ZTbgAA/usF+1S5WHdEDZDsxtBz4/eHh+IXY2CihaJwC10v1J7xC2XIQyNBDlXP2pPRZJJQs0WYqAAA",
+  "alt": "Flores amarillas en el parque, con la pileta y las sierras de fondo",
+  "src": "Entorno#15"
+ },
+ "parque-flor-detalle": {
+  "w": 1156,
+  "h": 867,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBQCdASoYABIAPu1gpk6ppSMiMBgMATAdiUAWI+MANUNMGioLTj9yE7VUH2rVZGTAAP6fYljhppzct7FtDWsbBdAWiZr/bbOfmfLP4RVWNO2WCumkKhhS7XxLRDE8EGxQi52C1oznwdqukDeAAA==",
+  "alt": "Detalle de una flor amarilla y roja en el parque",
+  "src": "Entorno#5"
+ },
+ "parque-arcoiris-sierras": {
+  "w": 963,
+  "h": 1280,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBQCdASoYACAAPu1mpk2ppaMiMBgMATAdiUAXYAIH8/kqb55+y6h/moPFtjdYIVQpgAD1VAEkgL9AiwPLH5L8cbz7vHwHVNZYJUGF4FNbR6sVOGbRy6EZsx8syAWPUTdLoznEVoBvKpilcQFGNsF3MTFPvLcpSqdEDGqgaPBWX0TpwAA=",
+  "alt": "Arcoíris sobre las sierras y el parque de la posada",
+  "src": "Entorno#12"
+ },
+ "parque-mesa-pileta": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JYgCdACPqOBoSJUNFJSAA/t9Xo+0ts5VA+f3XphR39OO36MwdS0vNT92zkonCNyBYUQdxSkAeKMccjo9nyg4+UyQlMpwA",
+  "alt": "Mesa de madera en el parque, frente a la pileta",
+  "src": "Entorno#21"
+ },
+ "parque-mesa-hierro": {
+  "w": 2048,
+  "h": 1365,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYABAAPu1mqk2ppaQiMAgBMB2JYwC7AB6+u9OZ7ahMMgAA/r9xganarLhvN+6xPd7YHG316GTuGnt+DnPYygDvTRE4wXocb3xktgA6ZXkHeLGpIAA=",
+  "alt": "Rincón del parque con mesa y sillas de hierro blancas",
+  "src": "Entorno#26"
+ },
+ "parque-terraza-lago": {
+  "w": 1280,
+  "h": 720,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APu1krU6ppaSiMAgBMB2JQBOmUABpZQlg6XxykxPHgAD2vIxesQ9BVKM1A1ibcb0FJd91+TQ7wZPTUGYKm2OUo7Ojjmx6iIdmZG8eHt7c8S7L5/FaHyrBu2uAAAA=",
+  "alt": "Mesa en la terraza de piedra con el lago al fondo",
+  "src": "Entorno#28"
+ },
+ "experiencia-yoga": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   768,
+   960,
+   1200
+  ],
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBQCdASoYACAAPuVkp02pJiOiMAwBIByJYgC1CSADAk+i1zttf53OM/OYHiopt1YgAP7qeQg2JPpUB3Z1YgIChfHfQ3WGHHp/rgmdLGurfwX2Ap3ufsAt3xApmr0QJzmOLVubbbwDmCYVEg4bT1LxlbVSETKdO5Z2iB7BrS+5rV3jIB4mLJ6h/Q/c9C/xqX2Zcfvs9VwPS+I5z7kzElpZiJtbIsz2vo14uAAA",
+  "alt": "Una profesora de yoga con los brazos abiertos en el parque, frente al lago",
+  "src": "Actividades-experiencias#3"
+ },
+ "experiencia-yoga-grupo": {
+  "w": 1280,
+  "h": 960,
+  "widths": [
+   480,
+   768,
+   960,
+   1280
+  ],
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwBACdASoYABIAPu1qsFAppiUjKAqpMB2JYgCsMoM/UCVWYkX6pIMQjppqc3QfeAAA/u6RxP0ThA7KtyZqbJrvx39ehIgz7jh3HoKVP1Xp1p+XCGrUdn8Z7V3R/ePT8pAk3NNBbT2l1UeMGkdg0MD+csFAAA==",
+  "alt": "Clase de yoga en grupo sobre el pasto, frente a la galería",
+  "src": "Actividades-experiencias#14"
+ },
+ "experiencia-astroturismo": {
+  "w": 720,
+  "h": 1280,
+  "widths": [
+   480,
+   720
+  ],
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBgCdASoYACsAPu1kr1GppKQiqrgKATAdiUAZIgdPrQY+mal9TXvDowWqFHSy0kL5IDBLkEHUv932QAD++Qtu6QHU/OOPriCLE7zVVPmC7arj3lBaJFGZ7igJX+09yxFHYxtiIlNDnkET31xFhOItBEpU1h7lDMR1rMe1d+uHLlWW5dYwQ4G9Z7KV2ScsnvAqH0mUgROpswv3wo0sMzKfLhAAAA==",
+  "alt": "Pablo mirando por un telescopio de noche",
+  "did": "exposición levantada",
+  "src": "Actividades-experiencias#4"
+ },
+ "experiencia-masajes": {
+  "w": 3072,
+  "h": 4080,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYACAAPuloqE2pJqQiMBgMASAdCUAYMgGTAK11uBwyYUlPSdm+tDQcQhH1H3KYAAD+y9SezLFPNJU7t6jS0vFA94H/dVkSTt0lkJ9Tjoa/rusp3Mf+UEQezOh64w1+8uz+Cc3IL2iPvqVWCNyp8AR4q3ialNl7tCKbZbR5HsuJz6IAAAA=",
+  "alt": "Masaje relajante en una camilla junto al ventanal",
+  "src": "Actividades-experiencias#8"
+ },
+ "experiencia-bici": {
+  "w": 1448,
+  "h": 1086,
+  "widths": [
+   480,
+   768,
+   960,
+   1448
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQBACdASoYABIAPuVio02pJaMiMAwBIByJQBlABDuGsoeP5DQ0tqkNlKWd3gAA/pG296GVtE9D22F9gqRzgRkIjc70LzkZFxQPQwTQG39yAL/ma+N8QJrQCMl3rn7FInBy7gAA",
+  "alt": "Pablo en bici de montaña en el parque, con el lago atrás",
+  "src": "Actividades-experiencias#15"
+ },
+ "atardecer-lavandas-vertical": {
+  "w": 1202,
+  "h": 2084,
+  "widths": [
+   480,
+   768,
+   960
+  ],
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBgCdASoYACoAPu1cq02ppKQiNVQMATAdiWMAsQ1ygQSMDA4UCg57hbPqf8kBxCwovBjzuXTHPr/4AAD+sTbNztOS75u4kCL3kaFi93XQ0S6Am0Rx8icWtll1ptgriAVmfNuYNzcnLjLWdBirtLIz/UpxiK65AZ++oZofAk0WmZIljJS0pa05+fBq+reyokV1nRkI8/CAAA==",
+  "alt": "Atardecer en el parque de la posada: lavandas en primer plano, la pileta con sus sombrillas de paja y las sierras al fondo",
+  "did": "recorte vertical del hero para celulares; grado común",
+  "src": "Entorno#4"
+ },
+ "pileta-vista-lago-vertical": {
+  "w": 901,
+  "h": 1365,
+  "widths": [
+   480,
+   768
+  ],
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBQCdASoYACQAPuFgqE2opaQiNVQMARAcCUAXqwZjmql8/QjNaO8ermlhnLAHKhMZdr8nrUgAAP7039Q8VeZcqzTxkuiNwhoyIDWgdE/u+NLGK6ppX6S//ksD0+bX1dtpNLG8xgTcqju0BaYNgsdN2RFHWUVFHUVW4oasiLlSkkQm+htjXZpmcIO5LmXAAAA=",
+  "alt": "La pileta con reposeras, la sombrilla de paja y el lago y las sierras al fondo",
+  "did": "recorte vertical del primer cuadro del hero para celulares",
+  "src": "Entorno#22"
+ },
+ "astroturismo-cielo": {
+  "w": 3946,
+  "h": 2634,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAgCdASoYABAAPu1iqk4ppaQiMAgBMB2JZQAAijeAAP7wt7908zs/pK/Seo1HNPTcCA4wAAA=",
+  "alt": "Cielo de noche lleno de estrellas sobre Traslasierra",
+  "did": "foto de Turismo Las Rabonas; sin grado cálido para no teñir el cielo",
+  "src": "Zona/astroturismo-cielo.jpg"
+ },
+ "zona-dique-aereo": {
+  "w": 5262,
+  "h": 3505,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABAAPu1kqk2ppaQiMAgBMB2JYgCdACIFeT/hvv1583+AgAD+Vey813bzTB5SdJ9AfxmkJnULlG1czEychgygPODnl+iMu7mRxAwKkOXeD8JBTTzkjZ0QIUp4AA==",
+  "alt": "Vista aérea del dique La Viña al atardecer, con las sierras de fondo",
+  "did": "foto de Turismo Las Rabonas",
+  "src": "Zona/dique-aereo-atardecer.jpg"
+ },
+ "zona-infiernillos": {
+  "w": 6000,
+  "h": 4000,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQBACdASoYABAAPu1kqU2ppaOiMAgBMB2JYgCsAB6vO36LdytPgN7BfcgQAP438SnOJ6MNorV2vx1O5COP1R6U8CaiUKT/6rWPwv5HJh+isrPRmpoXbnh54ZO0cAAA",
+  "alt": "Quebrada de Los Infiernillos: paredes de piedra, agua entre las rocas y un árbol amarillo",
+  "did": "foto de Turismo Las Rabonas",
+  "src": "Zona/infiernillos.jpg"
+ },
+ "zona-sendero-mirador": {
+  "w": 5488,
+  "h": 3664,
+  "widths": [
+   480,
+   768,
+   960,
+   1600
+  ],
+  "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYABAAPu1kqk4ppaQiMAgBMB2JbACdMoRwACn93r34cL88n5AA/sQ65h0OxJRIsBELF5XiFwVvFJUMufoPUjOBHoPavaROTFuFxOOgLJOS1I+nohad5Q2U5gKOUAAA",
+  "alt": "Las sierras y el monte serrano desde el sendero al mirador",
+  "did": "foto de Turismo Las Rabonas",
+  "src": "Zona/sendero-mirador.jpg"
+ }
+}

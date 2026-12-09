@@ -1,0 +1,8 @@
+WhatsApp*
+img/*.mp4
+*.jpeg
+.netlify/
+.claude/settings.local.json
+node_modules/
+assets/fotos-originales/
+assets/auditoria/
