@@ -70,6 +70,8 @@ for (const f of used) fs.copyFileSync(path.join(ROOT, 'fotos-web', f), path.join
 for (const d of ['fonts', 'icons']) fs.cpSync(path.join(ROOT, d), path.join(DIST, d), { recursive: true });
 fs.mkdirSync(path.join(DIST, 'img'), { recursive: true });
 for (const f of ['logo-mask.webp', 'logo-emblema-mask.webp']) fs.copyFileSync(path.join(ROOT, 'img', f), path.join(DIST, 'img', f));
+// posadadelparaiso.com.ar (Cloudflare Pages) sirve la raíz del repo: la página de la raíz es la misma que dist.
+for (const f of ['index.html', 'main.js', 'styles.css', 'robots.txt', 'sitemap.xml', '_headers']) fs.copyFileSync(path.join(DIST, f), path.join(ROOT, f));
 
 // controles: cada recurso local referenciado tiene que existir
 // solo los srcset son listas separadas por comas; en src y href la coma es parte de la URL
